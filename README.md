@@ -6,14 +6,12 @@ Aplicación web estática y responsiva correspondiente al **Parcial II (15 %)** 
 
 ---
 
-## Equipo de Desarrollo y Reparto en Jira (`L2`)
+## Equipo de Desarrollo y Reparto en Jira 
 
-* **Integrante 1** (`feature/configuracion-base`, `feature/vistas-acceso`) — Setup, repositorio, CSS base, `LayoutInstitucional.jsx`, rutas (`TASK-01` a `TASK-08`), `Registro.jsx` (`TASK-25`) y revisión Windows/Linux + merge a `main` (`TASK-27`).
-* **Integrante 2** (`feature/componentes-ui`, `feature/vistas-acceso`) — `BotonInteractivo.jsx`, `NavbarPublica.jsx` y `Footer.jsx` desktop y móvil (`TASK-09` a `TASK-13`), y `Login.jsx` (`TASK-24`).
-* **Integrante 3** (`feature/pagina-inicio`) — Página principal `Inicio.jsx` completa: Hero, 6 Accesos Rápidos, 4 Beneficios y sección "Conoce más del banco" (`TASK-14` a `TASK-20`).
-* **Integrante 4** (`feature/vistas-institucionales`) — Vistas `Servicios.jsx` (`TASK-21`), `Nosotros.jsx` (`TASK-22`), `Contacto.jsx` (`TASK-23`) y auditoría responsive/CSS (`TASK-26`).
-
-*(Equipo: Ana Caldera, Deannys Perez, Michelle Mendoza, Manuel Fuentes — Docente: Prof. Jorge Chiquin.)*
+* **Ana Caldera** (`feature/configuracion-base`, `feature/vistas-acceso`) — Setup, repositorio, CSS base, `LayoutInstitucional.jsx`, rutas (`TASK-01` a `TASK-08`), `Registro.jsx` (`TASK-25`) y revisión Windows/Linux + merge a `main` (`TASK-27`).
+* **Deannys Perez** (`feature/componentes-ui`, `feature/vistas-acceso`) — `BotonInteractivo.jsx`, `NavbarPublica.jsx` y `Footer.jsx` desktop y móvil (`TASK-09` a `TASK-13`), y `Login.jsx` (`TASK-24`).
+* **Michelle Mendoza** (`feature/pagina-inicio`) — Página principal `Inicio.jsx` completa: Hero, 6 Accesos Rápidos, 4 Beneficios y sección "Conoce más del banco" (`TASK-14` a `TASK-20`).
+* **Manuel Fuentes** (`feature/vistas-institucionales`) — Vistas `Servicios.jsx` (`TASK-21`), `Nosotros.jsx` (`TASK-22`), `Contacto.jsx` (`TASK-23`) y auditoría responsive/CSS (`TASK-26`).
 
 ---
 
@@ -37,7 +35,7 @@ Aplicación web estática y responsiva correspondiente al **Parcial II (15 %)** 
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone <URL_DEL_REPOSITORIO>
+   git clone https://github.com/yakguss/banco-universitario.git
    cd banco-universitario
    ```
 
